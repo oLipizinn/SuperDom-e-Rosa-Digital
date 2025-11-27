@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rosa Digital</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f5f5f5;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background-color: #fff8e1;
+            padding: 20px;
+            text-align: center;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        }
+
+        .logo {
+            max-width: 150px;
+            width: 100%;
+            height: auto;
+        }
+
+        .catalogo {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            padding: 20px;
+            gap: 20px;
+        }
+
+        .produto {
+            background-color: #ffffff;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            padding: 15px;
+            width: 200px;
+            text-align: center;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+            transition: .2s;
+        }
+
+        .produto:hover {
+            transform: scale(1.03);
+        }
+
+        .produto img {
+            max-width: 100%;
+            height: auto;
+            border-bottom: 1px solid #ddd;
+            margin-bottom: 10px;
+        }
+
+        .produto a {
+            text-decoration: none;
+            color: #ff9800;
+            font-weight: bold;
+        }
+
+        /* 📱 RESPONSIVIDADE */
+        @media (max-width: 768px) {
+            header {
+                padding: 15px;
+            }
+
+            .logo {
+                max-width: 120px;
+            }
+
+            .produto {
+                width: 45%;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .produto {
+                width: 100%;
+            }
+
+            .catalogo {
+                padding: 10px;
+            }
+
+            p {
+                font-size: 14px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <img src="img/WhatsApp_Image_2025-11-27_at_18.33.48-removebg-preview.png" alt="Logo da Empresa" class="logo">
+        <h1>Produtos Super Dom - Multiuso</h1>
+    </header>
+
+    <section class="catalogo">
+
+        <!-- Produto 1 -->
+        <div class="produto">
+            <img src="img/limpa ary fr.webp" alt="Produto 1">
+            <p>Limpa Grelha AIR FRYER Desengordurante Dom Line 250ml/120g</p>
+            <a href="https://shopee.com.br/product/1213044624/22494664317/" target="_blank">Ver mais</a>
+        </div>
+
+        <!-- Produto 2 -->
+        <div class="produto">
+            <img src="img/sg-11134201-821fc-mh0ta241ecjw68.webp" alt="Produto 2">
+            <p>Super Dom Spray Multiuso Detergente Desengordurante 300ml</p>
+            <a href="https://shopee.com.br/product/1213044624/22999181740/" target="_blank">Ver mais</a>
+        </div>
+
+        <!-- Produto 3 -->
+        <div class="produto">
+            <img src="img/sg-11134201-821di-mh293yew8iko47.webp" alt="Produto 3">
+            <p>Limpa Estofados Com Escova Couro Vinil Estofados Super Dom</p>
+            <a href="https://shopee.com.br/product/1213044624/23994672759/" target="_blank">Ver mais</a>
+        </div>
+
+        <!-- Produto 4 -->
+        <div class="produto">
+            <img src="img/sg-11134201-821fp-mh0xeeswzy8d22.webp" alt="Produto 4">
+            <p>Limpa Vidros Box Vitrines Mesas 300ml Chá Branco Super Dom</p>
+            <a href="https://shopee.com.br/product/1213044624/22994685673/" target="_blank">Ver mais</a>
+        </div>
+
+        <!-- Produto 5 -->
+        <div class="produto">
+            <img src="img/sg-11134201-821g2-mh0xeenggm4q51.webp" alt="Produto 5">
+            <p>Spray Limpa Forno Micro Ondas Desengordurante Domline</p>
+            <a href="https://shopee.com.br/product/1213044624/22994685666/" target="_blank">Ver mais</a>
+        </div>
+
+        <!-- Produto 6 -->
+        <div class="produto">
+            <img src="img/sg-11134201-821d5-mh0xeel4gf0o8f.webp" alt="Produto 6">
+            <p>Limpeza Vidro Brilho Sem Mancha Spray Super Dom 300ml</p>
+            <a href="https://shopee.com.br/product/1213044624/22994685658/" target="_blank">Ver mais</a>
+        </div>
+
+        <!-- Produto 7 -->
+        <div class="produto">
+            <img src="img/sg-11134201-821d3-mh0ta1yr0zrge7.webp" alt="Produto 7">
+            <p>Spray Limpa Grelha Domline Desincrusta Gordura 300ml</p>
+            <a href="https://shopee.com.br/product/1213044624/22494664316/" target="_blank">Ver mais</a>
+        </div>
+
+        <!-- Produto 8 -->
+        <div class="produto">
+            <img src="img/sg-11134201-821e1-mh0ta22c6dxr07.webp" alt="Produto 8">
+            <p>Lustra Moveis Super Dom Spray 250ml / 150g</p>
+            <a href="https://shopee.com.br/product/1213044624/22494664313/" target="_blank">Ver mais</a>
+        </div>
+
+        <!-- Produto 9 -->
+        <div class="produto">
+            <img src="img/sg-11134201-821fz-mh0ta1y3m70q80.webp" alt="Produto 9">
+            <p>Limpa Tênis Super Dom 150ml/95g - Domline</p>
+            <a href="https://shopee.com.br/product/1213044624/22999181742/" target="_blank">Ver mais</a>
+        </div>
+
+        <!-- Produto 10 -->
+        <div class="produto">
+            <img src="img/sg-11134201-821f9-mh0ta24hih3d97.webp" alt="Produto 10">
+            <p>Limpa Pó Ar Comprimido Domline Spray 300ml</p>
+            <a href="https://shopee.com.br/product/1213044624/22999181744/" target="_blank">Ver mais</a>
+        </div>
+
+        <!-- Produto 11 -->
+        <div class="produto">
+            <img src="img/sg-11134201-821d2-mh0ta22zpedmc8.webp" alt="Produto 11">
+            <p>Limpador Dom Line Spray Brilho Inox Super Dom 300ml</p>
+            <a href="https://shopee.com.br/product/1213044624/22999181745/" target="_blank">Ver mais</a>
+        </div>
+
+    </section>
+</body>
+</html>
